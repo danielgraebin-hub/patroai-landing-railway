@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Patroai Consultech & Holding — holding de IA aplicada com verticais escaláveis, governança e plataforma proprietária." />
+  <title>Patroai — Consultech & Holding</title>
+
+  <!-- SEO: depois que tiver /en, ajuste o href do EN -->
+  <link rel="alternate" hreflang="pt-BR" href="https://patroai.com/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://patroai.com/" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    html, body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; }
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.08); }
+    .softborder { border: 1px solid rgba(255,255,255,0.10); }
+    .gridfade:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(900px 500px at 18% 18%, rgba(99,102,241,.28), transparent 60%),
+        radial-gradient(900px 500px at 82% 12%, rgba(34,197,94,.18), transparent 55%),
+        radial-gradient(900px 500px at 55% 85%, rgba(236,72,153,.16), transparent 60%);
+      pointer-events:none;
+      filter:saturate(1.2);
+    }
+    .anchor { scroll-margin-top: 96px; }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-xl bg-white/10 grid place-items-center softborder">
+          <span class="text-sm font-semibold">P</span>
+        </div>
+        <div class="leading-tight">
+          <div class="font-semibold">Patroai</div>
+          <div class="text-xs text-slate-300">Consultech & Holding</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+        <a class="hover:text-white" href="#tese">Tese</a>
+        <a class="hover:text-white" href="#verticais">Verticais</a>
+        <a class="hover:text-white" href="#orkio">Orkio</a>
+        <a class="hover:text-white" href="#governanca">Governança</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a
+          href="https://wa.me/5551989697605?text=Ol%C3%A1%21%20Quero%20conhecer%20a%20Patroai%20e%20o%20Orkio."
+          class="hidden sm:inline-flex px-4 py-2 rounded-xl bg-white/10 softborder hover:bg-white/15 transition"
+          rel="noopener"
+          target="_blank"
+        >
+          WhatsApp
+        </a>
+
+        <a
+          href="mailto:Orkio@patroai.com?subject=Contato%20-%20Patroai%20%2F%20Orkio&body=Ol%C3%A1%2C%20quero%20conhecer%20a%20Patroai%20e%20o%20Orkio.%0A%0AContexto%3A%20%0AInteresse%3A%20(Investor%20Kit%20%2F%20Verticais%20%2F%20Parceria)%0A%0AObrigado!"
+          class="hidden sm:inline-flex px-4 py-2 rounded-xl bg-white text-slate-900 font-semibold hover:bg-slate-200 transition"
+        >
+          Falar por e-mail
+        </a>
+
+        <button id="menuBtn" class="md:hidden inline-flex w-10 h-10 rounded-xl bg-white/10 softborder items-center justify-center" aria-label="Abrir menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-white/5">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-3 text-sm text-slate-200">
+        <a class="hover:text-white" href="#tese">Tese</a>
+        <a class="hover:text-white" href="#verticais">Verticais</a>
+        <a class="hover:text-white" href="#orkio">Orkio</a>
+        <a class="hover:text-white" href="#governanca">Governança</a>
+
+        <div class="flex gap-2 pt-2">
+          <a
+            href="mailto:Orkio@patroai.com?subject=Contato%20-%20Patroai%20%2F%20Orkio&body=Ol%C3%A1%2C%20quero%20conhecer%20a%20Patroai%20e%20o%20Orkio.%0A%0AContexto%3A%20%0AInteresse%3A%20(Investor%20Kit%20%2F%20Verticais%20%2F%20Parceria)%0A%0AObrigado!"
+            class="inline-flex px-4 py-2 rounded-xl bg-white text-slate-900 font-semibold hover:bg-slate-200 transition w-fit"
+          >
+            Falar por e-mail
+          </a>
+          <a
+            href="https://wa.me/5551989697605?text=Ol%C3%A1%21%20Quero%20conhecer%20a%20Patroai%20e%20o%20Orkio."
+            class="inline-flex px-4 py-2 rounded-xl bg-white/10 softborder hover:bg-white/15 transition w-fit"
+            rel="noopener"
+            target="_blank"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="gridfade absolute inset-0"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 pt-16 pb-14">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 softborder text-xs text-slate-200">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        Holding de IA aplicada • Verticais • Governança
+      </div>
+
+      <div class="mt-6 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7">
+          <h1 class="text-4xl sm:text-5xl font-semibold tracking-tight">
+            Patroai: uma holding que transforma <span class="text-indigo-300">execução</span> em inteligência.
+          </h1>
+          <p class="mt-5 text-slate-300 text-lg leading-relaxed">
+            Criamos verticais de IA com base em um núcleo comum: <strong>Orkio (plataforma)</strong> + <strong>governança</strong> + <strong>integração</strong>.
+            O foco é entregar <strong>escala com confiança</strong>.
+          </p>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a
+              href="mailto:Orkio@patroai.com?subject=Investor%20Kit%20-%20Patroai&body=Ol%C3%A1%2C%20quero%20receber%20o%20Investor%20Kit%20da%20Patroai.%0A%0ANome%3A%0AOrganiza%C3%A7%C3%A3o%3A%0APerfil%3A%20(Fundo%2FAnjo%2FFamily%20Office%2FParceiro)%0A%0AObrigado!"
+              class="px-5 py-3 rounded-2xl bg-white text-slate-900 font-semibold hover:bg-slate-200 transition"
+            >
+              Solicitar Investor Kit (E-mail)
+            </a>
+
+            <a
+              href="https://wa.me/5551989697605?text=Ol%C3%A1%21%20Quero%20receber%20o%20Investor%20Kit%20da%20Patroai."
+              class="px-5 py-3 rounded-2xl bg-white/10 softborder hover:bg-white/15 transition"
+              rel="noopener"
+              target="_blank"
+            >
+              WhatsApp
+            </a>
+
+            <a
+              href="#orkio"
+              class="px-5 py-3 rounded-2xl bg-white/10 softborder hover:bg-white/15 transition"
+            >
+              Conhecer Orkio
+            </a>
+          </div>
+
+          <div class="mt-8 grid sm:grid-cols-3 gap-4 text-sm">
+            <div class="glass rounded-2xl p-4">
+              <div class="font-semibold">Repetibilidade</div>
+              <div class="text-slate-300 mt-1">Núcleo comum para reduzir custo marginal.</div>
+            </div>
+            <div class="glass rounded-2xl p-4">
+              <div class="font-semibold">Segurança</div>
+              <div class="text-slate-300 mt-1">Políticas explícitas e auditoria por desenho.</div>
+            </div>
+            <div class="glass rounded-2xl p-4">
+              <div class="font-semibold">Escala</div>
+              <div class="text-slate-300 mt-1">Playbooks por vertical para ir do MVP à recorrência.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="glass rounded-3xl p-6">
+            <div class="text-sm text-slate-200 font-semibold">Contato direto</div>
+
+            <div class="mt-4 rounded-2xl bg-slate-900/60 softborder p-4">
+              <div class="text-xs text-slate-300">E-mail</div>
+              <a class="mt-1 block text-sm text-slate-100 hover:underline" href="mailto:Orkio@patroai.com">Orkio@patroai.com</a>
+            </div>
+
+            <div class="mt-3 rounded-2xl bg-slate-900/60 softborder p-4">
+              <div class="text-xs text-slate-300">WhatsApp</div>
+              <a class="mt-1 block text-sm text-slate-100 hover:underline" href="https://wa.me/5551989697605" target="_blank" rel="noopener">
+                +55 51 98969-7605
+              </a>
+            </div>
+
+            <div class="mt-6 text-xs text-slate-400">
+              * Sem formulário, sem fricção: contato direto por e-mail e WhatsApp.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tese -->
+  <section id="tese" class="anchor max-w-6xl mx-auto px-4 py-14">
+    <div class="grid md:grid-cols-12 gap-10 items-start">
+      <div class="md:col-span-6">
+        <h2 class="text-2xl sm:text-3xl font-semibold">Tese</h2>
+        <p class="mt-4 text-slate-300 leading-relaxed">
+          IA virou requisito competitivo. O gargalo agora é <strong>confiança</strong>: governança, rastreabilidade, integrações e segurança.
+          A Patroai nasce para entregar <strong>IA aplicada</strong> com padrão B2B e repetibilidade.
+        </p>
+
+        <div class="mt-6 grid sm:grid-cols-2 gap-4">
+          <div class="glass rounded-2xl p-5">
+            <div class="font-semibold">Por que agora</div>
+            <div class="text-slate-300 text-sm mt-1">Automação é urgente; governança separa experimentos de negócios reais.</div>
+          </div>
+          <div class="glass rounded-2xl p-5">
+            <div class="font-semibold">Como vencemos</div>
+            <div class="text-slate-300 text-sm mt-1">Plataforma + playbooks por vertical + execução com controle.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-6">
+        <div class="glass rounded-3xl p-6">
+          <h3 class="font-semibold">O que isso significa na prática</h3>
+          <ul class="mt-4 space-y-3 text-sm text-slate-300">
+            <li class="flex gap-3"><span class="text-emerald-300">✓</span> Menor custo marginal para lançar novas verticais</li>
+            <li class="flex gap-3"><span class="text-emerald-300">✓</span> Menor risco por governança e auditoria de ponta a ponta</li>
+            <li class="flex gap-3"><span class="text-emerald-300">✓</span> Maior velocidade do MVP à recorrência</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verticais -->
+  <section id="verticais" class="anchor max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-2xl sm:text-3xl font-semibold">Verticais</h2>
+    <p class="mt-3 text-slate-300">Projetos nascidos do mesmo núcleo (Orkio + governança).</p>
+
+    <div class="mt-8 grid md:grid-cols-3 gap-4">
+      <div class="glass rounded-3xl p-6">
+        <div class="flex items-center justify-between">
+          <div class="text-sm text-slate-200 font-semibold">Fintegra</div>
+          <span class="text-xs px-2 py-1 rounded-full bg-emerald-400/15 text-emerald-200 softborder">Status: ajustável</span>
+        </div>
+        <div class="text-slate-300 mt-2 text-sm">
+          IA aplicada a operações financeiras: eficiência, risco e decisão assistida.
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-6">
+        <div class="flex items-center justify-between">
+          <div class="text-sm text-slate-200 font-semibold">Arquitec</div>
+          <span class="text-xs px-2 py-1 rounded-full bg-indigo-400/15 text-indigo-200 softborder">Status: ajustável</span>
+        </div>
+        <div class="text-slate-300 mt-2 text-sm">
+          Automação e IA para processos técnicos, projetos e documentação.
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-6">
+        <div class="flex items-center justify-between">
+          <div class="text-sm text-slate-200 font-semibold">DivinaMATCH</div>
+          <span class="text-xs px-2 py-1 rounded-full bg-pink-400/15 text-pink-200 softborder">Status: ajustável</span>
+        </div>
+        <div class="text-slate-300 mt-2 text-sm">
+          Conexões humanas guiadas por propósito, ética e confiança.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Orkio -->
+  <section id="orkio" class="anchor max-w-6xl mx-auto px-4 pb-14">
+    <div class="glass rounded-3xl p-8">
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-semibold">Orkio (plataforma proprietária)</h2>
+          <p class="mt-3 text-slate-300 leading-relaxed max-w-3xl">
+            O núcleo tecnológico que reduz o tempo de entrega e mantém governança:
+            <strong>agentes</strong>, <strong>observabilidade</strong> e <strong>integrações</strong> para execução real.
+          </p>
+        </div>
+
+        <a
+          href="mailto:Orkio@patroai.com?subject=Conhecer%20Orkio%20-%20Patroai&body=Ol%C3%A1%2C%20quero%20conhecer%20o%20Orkio.%0A%0AContexto%3A%20%0AObjetivo%3A%20%0AIntegra%C3%A7%C3%B5es%20necess%C3%A1rias%3A%20%0A%0AObrigado!"
+          class="px-5 py-3 rounded-2xl bg-white text-slate-900 font-semibold hover:bg-slate-200 transition w-fit"
+        >
+          Conhecer Orkio (E-mail)
+        </a>
+      </div>
+
+      <div class="mt-8 grid md:grid-cols-3 gap-4 text-sm">
+        <div class="rounded-2xl bg-slate-900/50 softborder p-5">
+          <div class="font-semibold">Agentes</div>
+          <div class="text-slate-300 mt-1">Papéis claros, ferramentas e políticas por contexto.</div>
+        </div>
+        <div class="rounded-2xl bg-slate-900/50 softborder p-5">
+          <div class="font-semibold">Observabilidade</div>
+          <div class="text-slate-300 mt-1">Logs e trilhas de decisão para auditoria e melhoria contínua.</div>
+        </div>
+        <div class="rounded-2xl bg-slate-900/50 softborder p-5">
+          <div class="font-semibold">Integrações</div>
+          <div class="text-slate-300 mt-1">APIs e conectores para CRMs, ERPs, WhatsApp e dados.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Governança -->
+  <section id="governanca" class="anchor max-w-6xl mx-auto px-4 py-14">
+    <div class="glass rounded-3xl p-8">
+      <h2 class="text-2xl sm:text-3xl font-semibold">Governança e LGPD by design</h2>
+      <p class="mt-3 text-slate-300 max-w-3xl">
+        Segurança e confiança são fundação: políticas explícitas, rastreabilidade e proteção de dados sensíveis.
+      </p>
+
+      <div class="mt-8 grid md:grid-cols-2 gap-4 text-sm">
+        <div class="rounded-2xl bg-slate-900/50 softborder p-5">
+          <div class="font-semibold">Controles</div>
+          <ul class="mt-2 text-slate-300 space-y-2">
+            <li>• RBAC + ABAC</li>
+            <li>• Auditoria e trilhas de decisão</li>
+            <li>• Versionamento e contratos de integração</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-slate-900/50 softborder p-5">
+          <div class="font-semibold">Dados</div>
+          <ul class="mt-2 text-slate-300 space-y-2">
+            <li>• Proteção de PII</li>
+            <li>• Mínimo privilégio</li>
+            <li>• Práticas de privacidade por padrão</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a
+          href="mailto:Orkio@patroai.com?subject=Investor%20Kit%20-%20Patroai&body=Ol%C3%A1%2C%20quero%20receber%20o%20Investor%20Kit%20da%20Patroai.%0A%0ANome%3A%0AOrganiza%C3%A7%C3%A3o%3A%0APerfil%3A%20(Fundo%2FAnjo%2FFamily%20Office%2FParceiro)%0A%0AObrigado!"
+          class="px-5 py-3 rounded-2xl bg-white text-slate-900 font-semibold hover:bg-slate-200 transition"
+        >
+          Solicitar Investor Kit (E-mail)
+        </a>
+
+        <a
+          href="https://wa.me/5551989697605?text=Ol%C3%A1%21%20Quero%20receber%20o%20Investor%20Kit%20da%20Patroai."
+          class="px-5 py-3 rounded-2xl bg-white/10 softborder hover:bg-white/15 transition"
+          rel="noopener"
+          target="_blank"
+        >
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <div class="font-semibold">Patroai Consultech & Holding</div>
+        <div class="text-sm text-slate-400 mt-1">IA aplicada • Verticais • Governança</div>
+        <div class="text-sm text-slate-400 mt-2">
+          <a class="hover:text-white" href="mailto:Orkio@patroai.com">Orkio@patroai.com</a>
+          <span class="mx-2">•</span>
+          <a class="hover:text-white" href="https://wa.me/5551989697605" target="_blank" rel="noopener">WhatsApp +55 51 98969-7605</a>
+        </div>
+      </div>
+      <div class="text-sm text-slate-400">
+        © <span id="year"></span> Patroai. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
